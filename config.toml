@@ -1,0 +1,9 @@
+[main]
+    # Путь к директории с входными CSV-файлами
+    input = './examples/input'
+
+    # Путь к директории для выходных CSV-файлов
+    output = './examples/output'
+
+    # Список масок имен файлов для фильтрации
+    filename_mask = ['level', 'trade']
